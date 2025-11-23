@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<title>Health / Food — Telugu News</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="logo"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png" alt="logo"><div><div style="font-weight:700">సమాచారం</div><div style="font-size:12px;color:#cfe0ff">Telugu News</div></div></div>
+      <nav>
+        <ul>
+          <li><a href="index.html">హోమ్</a></li>
+          <li><a href="entertainment.html">ఎంటర్టైన్మెంట్</a></li>
+          <li><a href="trending.html">ట్రెండింగ్</a></li>
+          <li><a href="devotional.html">డివోషనల్</a></li>
+          <li><a href="sports.html">స్పోర్ట్స్</a></li>
+          <li><a href="business.html">బిజినెస్</a></li>
+          <li><a href="health.html" class="active">హెల్త్ / ఫOOD</a></li>
+          <li><a href="weather.html">వాతావరణం</a></li>
+          <li><a href="education.html">ఎడ్యుకేషన్</a></li>
+          <li><a href="moviereviews.html">మూవీ రివ్యూస్</a></li>
+        </ul>
+      </nav>
+      <div class="icons"><div class="top-search"><input type="text" id="headerSearch" placeholder="సెర్చ్..." /></div><div class="live-btn">LIVE</div></div>
+    </div>
+    <div class="container flash" style="display:flex;align-items:center;gap:12px;">
+      <div class="label">Search</div>
+      <div class="ticker" id="ticker"><p>స్వాగతం — హెల్త్ మరియు ఫుడ్ టిప్స్ ఇక్కడ...</p></div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="left">
+      <div class="card">
+        <div class="section-title"><h2>హెల్త్ / ఫుడ్</h2><a class="readmore" href="#">More</a></div>
+        <div class="grid">
+          <div class="news-card"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png"><div><p><strong>బొమ్మకూర ఆరోగ్య ప్రయోజనాలు</strong></p><p class="muted">బొమ్మకూరలో సమృద్ధిగా విటమిన్లు...</p></div></div>
+          <div class="news-card"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png"><div><p><strong>మార్గదర్శక ఆహార ప్లాన్</strong></p><p class="muted">ఫిట్‌నెస్ కోసం సరైన ఆహారం...</p></div></div>
+          <div class="news-card"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png"><div><p><strong>వంటలలో నూతన ట్రెండ్</strong></p><p class="muted">ప్ర favorito recipes...</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right-column">
+      <div class="card"><h4 style="margin:6px 0">బెస్ట్ రెసిపీస్</h4><p class="muted">వారానికి 5 సులభ వంటకాలు</p></div>
+      <div class="card"><h4 style="margin:6px 0">ఆరోగ్య టిప్స్</h4><p class="muted">రోజూ 30 నిమిషాలు వ్యాయామం</p></div>
+      <div class="ad card">Advertisement</div>
+    </aside>
+  </main>
+
+  <footer><div class="container muted">© 2025 Telugu News — Health</div></footer>
+
+  <script>
+    document.getElementById('headerSearch').addEventListener('keydown', function(e){ if(e.key==='Enter'){ const q=this.value.trim().toLowerCase(); if(!q) return; alert('Search for: '+q); }});
+  </script>
+</body>
+</html>

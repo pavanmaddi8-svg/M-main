@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<title>Weather — Telugu News</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="logo"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png" alt="logo"><div><div style="font-weight:700">సమాచారం</div><div style="font-size:12px;color:#cfe0ff">Telugu News</div></div></div>
+      <nav>
+        <ul>
+          <li><a href="index.html">హోమ్</a></li>
+          <li><a href="entertainment.html">ఎంటర్టైన్మెంట్</a></li>
+          <li><a href="trending.html">ట్రెండింగ్</a></li>
+          <li><a href="devotional.html">డివోషనల్</a></li>
+          <li><a href="sports.html">స్పోర్ట్స్</a></li>
+          <li><a href="business.html">బిజినెస్</a></li>
+          <li><a href="health.html">హెల్త్ / ఫOOD</a></li>
+          <li><a href="weather.html" class="active">వాతావరణం</a></li>
+          <li><a href="education.html">ఎడ్యుకేషన్</a></li>
+          <li><a href="moviereviews.html">మూవీ రివ్యూస్</a></li>
+        </ul>
+      </nav>
+      <div class="icons"><div class="top-search"><input type="text" id="headerSearch3" placeholder="సెర్చ్..." /></div><div class="live-btn">LIVE</div></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="section-title"><h2>వాతావరణం</h2></div>
+      <p class="muted">Hyderabad: 31°C • Haze • Wind 6 km/h</p>
+      <div style="margin-top:12px" class="grid">
+        <div class="card"><h3>నగరాల వారీగా వాతావరణం</h3><p class="muted">Hyderabad — 31°C, Vijayawada — 33°C, Visakhapatnam — 29°C</p></div>
+        <div class="card"><h3>మొదటి హెచ్చరికలు</h3><p class="muted">తీవ్ర వర్షం లేదా వానలకు సూచనలు</p></div>
+        <div class="card"><h3>సాంకేతిక విశ్లేషణ</h3><p class="muted">వాయు నాణ్యత మరియు ఇతర సూచికలు</p></div>
+      </div>
+    </div>
+  </main>
+
+  <footer><div class="container muted">© 2025 Telugu News — Weather</div></footer>
+
+  <script>
+    document.getElementById('headerSearch3').addEventListener('keydown', function(e){ if(e.key==='Enter'){ const q=this.value.trim(); if(!q) return; alert('Search: '+q); }});
+  </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<title>Movie Reviews — Telugu News</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="logo"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png" alt="logo"><div><div style="font-weight:700">సమాచారం</div><div style="font-size:12px;color:#cfe0ff">Telugu News</div></div></div>
+      <nav>
+        <ul>
+          <li><a href="index.html">హోమ్</a></li>
+          <li><a href="entertainment.html">ఎంటర్టైన్మెంట్</a></li>
+          <li><a href="trending.html">ట్రెండింగ్</a></li>
+          <li><a href="devotional.html">డివోషనల్</a></li>
+          <li><a href="sports.html">స్పోర్ట్స్</a></li>
+          <li><a href="business.html">బిజినెస్</a></li>
+          <li><a href="health.html">హెల్త్ / ఫOOD</a></li>
+          <li><a href="weather.html">వాతావరణం</a></li>
+          <li><a href="education.html">ఎడ్యుకేషన్</a></li>
+          <li><a href="moviereviews.html" class="active">మూవీ రివ్యూస్</a></li>
+        </ul>
+      </nav>
+      <div class="icons"><div class="top-search"><input type="text" id="headerSearch5" placeholder="సెర్చ్..." /></div><div class="live-btn">LIVE</div></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="section-title"><h2>మూవీ రివ్యూస్</h2><a class="readmore" href="#">More</a></div>
+      <div class="grid">
+        <div class="news-card"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png"><div><p><strong>సినిమా: స్టార్ పవర్</strong></p><p class="muted">రెండిటి కథ, సంగీతం, నటన విశ్లేషణ</p></div></div>
+        <div class="news-card"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png"><div><p><strong>ఇండిపెండెంట్ మూవీస్</strong></p><p class="muted">బజెట్ ఫ్రెండ్‌లీ చిత్రాలు</p></div></div>
+        <div class="news-card"><img src="/mnt/data/Screenshot 2025-11-23 at 2.48.45 PM.png"><div><p><strong>ఓల్డ్ క్లాసిక్స్ రివిసిటెడ్</strong></p><p class="muted">పురాతన ఫిలిమ్స్ గురించి</p></div></div>
+      </div>
+    </div>
+  </main>
+
+  <footer><div class="container muted">© 2025 Telugu News — Movie Reviews</div></footer>
+
+  <script>
+    document.getElementById('headerSearch5').addEventListener('keydown', function(e){ if(e.key==='Enter'){ const q=this.value.trim(); if(!q) return; alert('Search: '+q); }});
+  </script>
+</body>
+</html>
